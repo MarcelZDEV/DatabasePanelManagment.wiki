@@ -1,0 +1,8 @@
+- Navbar is on top of the site, on click image you will can see menu 
+- Navbar buttons: 
+  - Button home is move you to home page.  
+  - Button Database is move you to database home page, if you are't login to site you will must login. 
+  - Account button is move you to account site where you can find Login, Register, Logout buttons:
+    - Login button is move you to Login page where you can login on your exist account
+    - Register button is move you to register page where you can create your account. Default account type is 'normal'
+    - Logout button is Logout you from page 
